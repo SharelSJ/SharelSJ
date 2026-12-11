@@ -2,7 +2,7 @@
 
 Design technologist and researcher working at the intersection of physical, computational, and intelligent systems.
 
-[🌼 LinkedIn](https://www.linkedin.com/in/sharelsj/) · [🌻 Substack](https://sharelsj.substack.com/) · [🌷 Website](https://sharel.org)
+[LinkedIn](https://www.linkedin.com/in/sharelsj/) · [Substack](https://sharelsj.substack.com/) · [Website](https://sharel.org)
 
 ### Current focus
 
