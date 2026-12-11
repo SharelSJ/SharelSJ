@@ -21,4 +21,4 @@ Architecture, environmental simulation, and computational design.
 - Speaker at ACM SIGGRAPH, Autodesk University, and Cesium DevCon
 - Autodesk University 2024 Top-Rated Class Award
 
-I document my research and technical explorations on [Substack ↗](https://sharelsj.substack.com/).
+I document my research and technical explorations on [Substack](https://sharelsj.substack.com/) ↗.
